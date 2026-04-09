@@ -1,0 +1,60 @@
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 1 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.278377 Mbps
+	  Delay:      +1.31552e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 2 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0495563 Mbps
+	  Delay:      +7.38979e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 3 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0388111 Mbps
+	  Delay:      +9.43573e+06ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 4 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   5828
+	  Rx Bytes:   5828
+	  Throughput: 0.328619 Mbps
+	  Delay:      +2.28535e+07ns
+Not wormtunnel: Source: 10.0.1.4 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.4 -> 10.0.1.1)
+	  Tx Bytes:   368
+	  Rx Bytes:   368
+	  Throughput: 0.00845137 Mbps
+	  Delay:      +6.21563e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 1 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.278377 Mbps
+	  Delay:      +1.31552e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 2 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0495563 Mbps
+	  Delay:      +7.38979e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 3 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0388111 Mbps
+	  Delay:      +9.43573e+06ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 4 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   5828
+	  Rx Bytes:   5828
+	  Throughput: 0.328619 Mbps
+	  Delay:      +2.28535e+07ns
+Not wormtunnel: Source: 10.0.1.4 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.4 -> 10.0.1.1)
+	  Tx Bytes:   368
+	  Rx Bytes:   368
+	  Throughput: 0.00845137 Mbps
+	  Delay:      +6.21563e+06ns

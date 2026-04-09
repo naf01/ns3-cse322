@@ -1,0 +1,4 @@
+Time	Phase	Node	RTT(ms)	HC	SSI(dBm)	Score	Component
+0.100	NORMAL	1	12.000	2	-65.000	0.500	Normal
+0.100	NORMAL	2	12.000	3	-62.000	0.100	Normal
+0.100	NORMAL	3	14.000	4	-68.000	1.267	Normal

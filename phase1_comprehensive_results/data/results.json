@@ -1,0 +1,22 @@
+{
+  "0": {
+    "topology": "P2P (Linear Chain)",
+    "results": []
+  },
+  "1": {
+    "topology": "BUS (Shared Medium CSMA)",
+    "results": []
+  },
+  "2": {
+    "topology": "MESH (Fully Connected)",
+    "results": []
+  },
+  "3": {
+    "topology": "STAR (Hub-Spoke)",
+    "results": []
+  },
+  "4": {
+    "topology": "RING (Circular)",
+    "results": []
+  }
+}

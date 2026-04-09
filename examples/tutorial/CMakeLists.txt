@@ -76,3 +76,21 @@ build_example(
     ${libinternet}
     ${libapplications}
 )
+
+# filepath: /home/abtikas/Downloads/ns3/ns-3-dev/examples/tutorial/CMakeLists.txt
+build_example(
+  NAME wormhole
+  SOURCE_FILES wormhole.cc
+               tutorial-app.cc
+  LIBRARIES_TO_LINK
+    ${libcore}
+    ${libstats}
+    ${libpoint-to-point}
+    ${libinternet}
+    ${libapplications}
+    ${libwifi}          # Add this for WifiHelper and YansWifiPhyHelper
+    ${libaodv}          # Add this for AodvHelper
+    ${libmobility}      # Add this for MobilityHelper
+    ${libflow-monitor}  # Add this for FlowMonitorHelper
+    ${libnetanim}       # Add this for AnimationInterface
+)

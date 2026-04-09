@@ -167,7 +167,10 @@ RoutingProtocol::RoutingProtocol()
       m_htimer(Timer::CANCEL_ON_DESTROY),
       m_rreqRateLimitTimer(Timer::CANCEL_ON_DESTROY),
       m_rerrRateLimitTimer(Timer::CANCEL_ON_DESTROY),
-      m_lastBcastTime()
+      m_lastBcastTime(),
+      m_enableWrmAttack(false),
+      m_firstEndWormTunnel("0.0.0.0"),
+      m_secondEndWormTunnel("0.0.0.0")
 {
     m_nb.SetCallback(MakeCallback(&RoutingProtocol::SendRerrWhenBreaksLinkToNextHop, this));
 }
@@ -321,6 +324,24 @@ RoutingProtocol::GetTypeId()
                           MakeBooleanAccessor(&RoutingProtocol::SetBroadcastEnable,
                                               &RoutingProtocol::GetBroadcastEnable),
                           MakeBooleanChecker())
+            .AddAttribute("EnableWrmAttack",
+                          "Enable wormhole attack behavior.",
+                          BooleanValue(false),
+                          MakeBooleanAccessor(&RoutingProtocol::SetEnableWrmAttack,
+                                              &RoutingProtocol::GetEnableWrmAttack),
+                          MakeBooleanChecker())
+            .AddAttribute("FirstEndWifiWormTunnel",
+                          "IP address of first end of wormhole tunnel.",
+                          Ipv4AddressValue("0.0.0.0"),
+                          MakeIpv4AddressAccessor(&RoutingProtocol::SetFirstEndWormTunnel,
+                                                  &RoutingProtocol::GetFirstEndWormTunnel),
+                          MakeIpv4AddressChecker())
+            .AddAttribute("SecondEndWifiWormTunnel",
+                          "IP address of second end of wormhole tunnel.",
+                          Ipv4AddressValue("0.0.0.0"),
+                          MakeIpv4AddressAccessor(&RoutingProtocol::SetSecondEndWormTunnel,
+                                                  &RoutingProtocol::GetSecondEndWormTunnel),
+                          MakeIpv4AddressChecker())
             .AddAttribute("UniformRv",
                           "Access to the underlying UniformRandomVariable",
                           StringValue("ns3::UniformRandomVariable"),

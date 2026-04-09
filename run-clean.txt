@@ -1,0 +1,216 @@
+
+======================================================================
+  Wormhole Detection — Phase 1A (EWMA) + Phase 1B (Fusion)
+  Wormhole enabled : YES
+  Sim time         : 60s
+======================================================================
+
+Node addresses:
+  n0 : 10.0.0.1
+  n1 : 10.0.0.2
+  n2 : 10.0.0.3
+  n3 : 10.0.0.4
+  n4 : 10.0.0.5
+  n5 : 10.0.0.6
+  n6 : 10.0.0.7
+  n7 : 10.0.0.8
+  WM_A : 10.0.0.9
+  WM_B : 10.0.0.10
+
+[EWMA pre-seeded: WM_A baseline ~4ms over 5 samples]
+
+Starting simulation (60s)...
+
+[t=5.010s]  RTT->10.0.0.2  measured=9.685ms  threshold=29.054ms
+[t=5.316s]  RTT->10.0.0.3  measured=16.354ms  threshold=49.062ms
+[t=5.609s]  RTT->10.0.0.9  measured=8.987ms  threshold=7.318ms  *** EWMA ANOMALY ***
+
+  *** [FUSION] WORMHOLE FLAGGED ***
+      Link:      10.0.0.1 -> 10.0.0.9
+      W_score:   0.6087 (threshold=0.4500)
+      dRTT_norm: 1.1865  dHop_norm: 0.0000  dRSSI_norm: 0.0769
+  !! FUSION FLAG: W_score=0.6087  [dRTT=1.1865 dHop=0.0000 dRSSI=0.0769]
+[t=6.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=28.280ms
+[t=6.602s]  RTT->10.0.0.9  measured=2.004ms  threshold=8.360ms
+[t=6.803s]  RTT->10.0.0.3  measured=2.584ms  threshold=46.802ms
+[t=7.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=30.370ms
+[t=7.602s]  RTT->10.0.0.9  measured=1.984ms  threshold=8.966ms
+[t=8.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=28.248ms
+[t=8.303s]  RTT->10.0.0.3  measured=2.544ms  threshold=49.519ms
+[t=8.602s]  RTT->10.0.0.9  measured=2.424ms  threshold=8.139ms
+[t=9.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=24.528ms
+[t=9.603s]  RTT->10.0.0.9  measured=2.604ms  threshold=6.777ms
+[t=9.802s]  RTT->10.0.0.3  measured=2.184ms  threshold=46.211ms
+[t=10.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=20.501ms
+[t=10.602s]  RTT->10.0.0.9  measured=2.024ms  threshold=6.163ms
+[t=11.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=16.756ms
+[t=11.302s]  RTT->10.0.0.3  measured=2.044ms  threshold=40.609ms
+[t=11.602s]  RTT->10.0.0.9  measured=2.084ms  threshold=5.767ms
+[t=12.002s]  RTT->10.0.0.2  measured=2.087ms  threshold=12.464ms
+[t=12.602s]  RTT->10.0.0.9  measured=2.204ms  threshold=5.077ms
+[t=12.802s]  RTT->10.0.0.3  measured=2.104ms  threshold=34.272ms
+[t=13.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=9.889ms
+[t=13.602s]  RTT->10.0.0.9  measured=2.484ms  threshold=4.170ms
+[t=14.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=8.571ms
+[t=14.303s]  RTT->10.0.0.3  measured=2.524ms  threshold=27.841ms
+[t=14.602s]  RTT->10.0.0.9  measured=2.044ms  threshold=3.824ms
+[t=15.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=7.215ms
+[t=15.602s]  RTT->10.0.0.9  measured=2.104ms  threshold=3.702ms
+[t=15.802s]  RTT->10.0.0.3  measured=2.024ms  threshold=22.664ms
+[t=16.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=5.982ms
+[t=16.602s]  RTT->10.0.0.9  measured=2.444ms  threshold=3.404ms
+[t=17.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=4.929ms
+[t=17.302s]  RTT->10.0.0.3  measured=2.144ms  threshold=18.510ms
+[t=17.602s]  RTT->10.0.0.9  measured=2.364ms  threshold=3.051ms
+[t=18.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=4.060ms
+[t=18.602s]  RTT->10.0.0.9  measured=2.444ms  threshold=2.861ms
+[t=18.803s]  RTT->10.0.0.3  measured=2.504ms  threshold=14.656ms
+[t=19.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=3.361ms
+[t=19.602s]  RTT->10.0.0.9  measured=2.184ms  threshold=2.879ms
+[t=20.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=2.806ms
+[t=20.302s]  RTT->10.0.0.3  measured=2.264ms  threshold=11.746ms
+[t=20.602s]  RTT->10.0.0.9  measured=2.044ms  threshold=3.000ms
+[t=21.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=2.370ms
+[t=21.602s]  RTT->10.0.0.9  measured=2.304ms  threshold=2.893ms
+[t=21.802s]  RTT->10.0.0.3  measured=2.464ms  threshold=9.489ms
+[t=22.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=2.030ms
+[t=22.603s]  RTT->10.0.0.9  measured=2.604ms  threshold=3.025ms
+[t=23.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.766ms
+[t=23.302s]  RTT->10.0.0.3  measured=2.424ms  threshold=7.712ms
+[t=23.602s]  RTT->10.0.0.9  measured=2.144ms  threshold=3.148ms
+[t=24.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.562ms
+[t=24.602s]  RTT->10.0.0.9  measured=2.484ms  threshold=3.105ms
+[t=24.802s]  RTT->10.0.0.3  measured=2.344ms  threshold=6.498ms
+[t=25.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.405ms
+[t=25.603s]  RTT->10.0.0.9  measured=2.564ms  threshold=3.150ms
+[t=26.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.284ms
+[t=26.302s]  RTT->10.0.0.3  measured=2.204ms  threshold=5.720ms
+[t=26.602s]  RTT->10.0.0.9  measured=2.144ms  threshold=3.198ms
+[t=27.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.191ms
+[t=27.602s]  RTT->10.0.0.9  measured=2.344ms  threshold=2.979ms
+[t=27.802s]  RTT->10.0.0.3  measured=1.984ms  threshold=5.300ms
+[t=28.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.120ms
+[t=28.602s]  RTT->10.0.0.9  measured=2.044ms  threshold=2.961ms
+[t=29.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.065ms
+[t=29.303s]  RTT->10.0.0.3  measured=2.564ms  threshold=4.547ms
+[t=29.602s]  RTT->10.0.0.9  measured=2.204ms  threshold=2.891ms
+[t=30.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=1.023ms
+[t=30.602s]  RTT->10.0.0.9  measured=2.364ms  threshold=2.775ms
+[t=30.802s]  RTT->10.0.0.3  measured=2.044ms  threshold=4.113ms
+[t=31.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.991ms
+[t=31.602s]  RTT->10.0.0.9  measured=2.424ms  threshold=2.799ms
+[t=32.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.966ms
+[t=32.303s]  RTT->10.0.0.3  measured=2.524ms  threshold=3.780ms
+[t=32.602s]  RTT->10.0.0.9  measured=2.304ms  threshold=2.698ms
+[t=33.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.947ms
+[t=33.602s]  RTT->10.0.0.9  measured=2.064ms  threshold=2.751ms
+[t=33.802s]  RTT->10.0.0.3  measured=2.424ms  threshold=3.282ms
+[t=34.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.933ms
+[t=34.604s]  RTT->10.0.0.9  measured=3.510ms  threshold=2.823ms  *** EWMA ANOMALY ***
+[t=35.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.921ms
+[t=35.302s]  RTT->10.0.0.3  measured=2.084ms  threshold=3.212ms
+[t=35.602s]  RTT->10.0.0.9  measured=2.004ms  threshold=2.899ms
+[t=36.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.913ms
+[t=36.603s]  RTT->10.0.0.9  measured=2.544ms  threshold=3.132ms
+[t=36.802s]  RTT->10.0.0.3  measured=2.044ms  threshold=3.303ms
+[t=37.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.906ms
+[t=37.603s]  RTT->10.0.0.9  measured=3.390ms  threshold=3.252ms  *** EWMA ANOMALY ***
+[t=38.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.902ms
+[t=38.302s]  RTT->10.0.0.3  measured=2.364ms  threshold=3.133ms
+[t=38.603s]  RTT->10.0.0.9  measured=3.390ms  threshold=3.252ms  *** EWMA ANOMALY ***
+[t=39.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.898ms
+[t=39.602s]  RTT->10.0.0.9  measured=2.004ms  threshold=3.247ms
+[t=39.802s]  RTT->10.0.0.3  measured=2.244ms  threshold=2.876ms
+[t=40.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.895ms
+[t=40.602s]  RTT->10.0.0.9  measured=2.484ms  threshold=3.261ms
+[t=41.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.893ms
+[t=41.303s]  RTT->10.0.0.3  measured=2.504ms  threshold=2.895ms
+[t=41.602s]  RTT->10.0.0.9  measured=2.484ms  threshold=3.258ms
+[t=42.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.891ms
+[t=42.602s]  RTT->10.0.0.9  measured=2.424ms  threshold=3.110ms
+[t=42.803s]  RTT->10.0.0.3  measured=2.584ms  threshold=3.087ms
+[t=43.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.890ms
+[t=43.602s]  RTT->10.0.0.9  measured=2.344ms  threshold=2.851ms
+[t=44.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.889ms
+[t=44.302s]  RTT->10.0.0.3  measured=2.004ms  threshold=3.303ms
+[t=44.602s]  RTT->10.0.0.9  measured=2.184ms  threshold=2.776ms
+[t=45.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.888ms
+[t=45.602s]  RTT->10.0.0.9  measured=2.164ms  threshold=2.795ms
+[t=45.802s]  RTT->10.0.0.3  measured=2.224ms  threshold=3.166ms
+[t=46.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.887ms
+[t=46.603s]  RTT->10.0.0.9  measured=3.418ms  threshold=2.780ms  *** EWMA ANOMALY ***
+[t=47.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.887ms
+[t=47.302s]  RTT->10.0.0.3  measured=2.064ms  threshold=3.019ms
+[t=47.602s]  RTT->10.0.0.9  measured=2.484ms  threshold=2.889ms
+[t=48.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=48.603s]  RTT->10.0.0.9  measured=2.524ms  threshold=3.017ms
+[t=48.802s]  RTT->10.0.0.3  measured=2.184ms  threshold=2.848ms
+[t=49.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=49.602s]  RTT->10.0.0.9  measured=2.184ms  threshold=3.041ms
+[t=50.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=50.302s]  RTT->10.0.0.3  measured=2.424ms  threshold=2.831ms
+[t=50.603s]  RTT->10.0.0.9  measured=3.422ms  threshold=3.011ms  *** EWMA ANOMALY ***
+[t=51.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=51.603s]  RTT->10.0.0.9  measured=3.258ms  threshold=3.011ms  *** EWMA ANOMALY ***
+[t=51.802s]  RTT->10.0.0.3  measured=2.144ms  threshold=2.839ms
+[t=52.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=52.602s]  RTT->10.0.0.9  measured=2.044ms  threshold=3.087ms
+[t=53.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.886ms
+[t=53.302s]  RTT->10.0.0.3  measured=2.084ms  threshold=2.787ms
+[t=53.604s]  RTT->10.0.0.9  measured=3.722ms  threshold=3.105ms  *** EWMA ANOMALY ***
+[t=54.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.885ms
+[t=54.602s]  RTT->10.0.0.9  measured=2.404ms  threshold=3.055ms
+[t=54.802s]  RTT->10.0.0.3  measured=1.984ms  threshold=2.815ms
+[t=55.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.885ms
+[t=55.603s]  RTT->10.0.0.9  measured=2.584ms  threshold=3.151ms
+[t=56.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.885ms
+[t=56.303s]  RTT->10.0.0.3  measured=2.584ms  threshold=3.141ms
+[t=56.602s]  RTT->10.0.0.9  measured=2.004ms  threshold=3.327ms
+[t=57.001s]  RTT->10.0.0.2  measured=0.885ms  threshold=0.885ms
+[t=57.603s]  RTT->10.0.0.9  measured=3.398ms  threshold=3.349ms  *** EWMA ANOMALY ***
+[t=57.802s]  RTT->10.0.0.3  measured=2.444ms  threshold=3.278ms
+
+======================================================================
+  RESULTS — Phase 1A (EWMA) + Phase 1B (Fusion)
+======================================================================
+
+[Fusion Summary — Node 0]
+  Total observations : 142
+  Wormhole flags     : 1
+  Detection rate     : 0.7%
+  Known baselines (dst -> min_hops):
+    10.0.0.2 -> 1 hops
+    10.0.0.3 -> 1 hops
+    10.0.0.9 -> 1 hops
+
+[EWMA State — Node 0]
+Neighbor            EWMA_RTT(ms)  EWMA_DEV(ms)  Threshold(ms) Samples 
+----------------------------------------------------------------------
+10.0.0.2            0.885         0.000         0.885         106     
+10.0.0.3            2.297         0.230         3.215         72      
+10.0.0.9            2.278         0.268         3.349         93      
+
+CSV log: wormhole-rtt-log.csv
+
+[Flow Monitor]
+  Flow 1  10.0.0.1 -> 10.0.0.2  Tx=53  Rx=53  Lost=0  AvgDelay=0ms
+  Flow 2  10.0.0.1 -> 10.0.0.8  Tx=110  Rx=110  Lost=0  AvgDelay=6ms
+  Flow 3  10.0.0.2 -> 10.0.0.1  Tx=53  Rx=53  Lost=0  AvgDelay=0ms
+  Flow 4  10.0.0.4 -> 10.0.0.9  Tx=1  Rx=1  Lost=0  AvgDelay=17ms
+  Flow 5  10.0.0.4 -> 10.0.0.8  Tx=1  Rx=1  Lost=0  AvgDelay=20ms
+  Flow 6  10.0.0.7 -> 10.0.0.9  Tx=1  Rx=1  Lost=0  AvgDelay=9ms
+  Flow 7  10.0.0.7 -> 10.0.0.8  Tx=1  Rx=1  Lost=0  AvgDelay=5ms
+  Flow 8  10.0.0.9 -> 10.0.0.7  Tx=1  Rx=1  Lost=0  AvgDelay=8ms
+  Flow 9  10.0.0.9 -> 10.0.0.2  Tx=2  Rx=2  Lost=0  AvgDelay=4ms
+  Flow 10  10.0.0.2 -> 10.0.0.1  Tx=4  Rx=4  Lost=0  AvgDelay=0ms
+  Flow 11  10.0.0.9 -> 10.0.0.4  Tx=1  Rx=1  Lost=0  AvgDelay=9ms
+  Flow 12  10.0.0.8 -> 10.0.0.1  Tx=110  Rx=110  Lost=0  AvgDelay=3ms
+  Flow 13  10.0.0.1 -> 10.0.0.3  Tx=36  Rx=36  Lost=0  AvgDelay=1ms
+  Flow 14  10.0.0.2 -> 10.0.0.3  Tx=1  Rx=1  Lost=0  AvgDelay=5ms
+  Flow 15  10.0.0.1 -> 10.0.0.2  Tx=2  Rx=2  Lost=0  AvgDelay=1ms
+  Flow 16  10.0.0.3 -> 10.0.0.1  Tx=36  Rx=36  Lost=0  AvgDelay=1ms
+  Flow 17  10.0.0.1 -> 10.0.0.9  Tx=53  Rx=53  Lost=0  AvgDelay=1ms
+  Flow 18  10.0.0.2 -> 10.0.0.9  Tx=1  Rx=1  Lost=0  AvgDelay=1ms
+  Flow 19  10.0.0.9 -> 10.0.0.1  Tx=53  Rx=53  Lost=0  AvgDelay=1ms
+
+Done. CSV: wormhole-rtt-log.csv

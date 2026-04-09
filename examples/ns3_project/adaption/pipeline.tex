@@ -1,0 +1,191 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{booktabs}
+
+\title{Adaptive Multi-Phase Wormhole Detection in MANET using Statistical Learning and Distributed Intelligence}
+
+\author{
+\IEEEauthorblockN{Md. Nazmus Sakib}
+\IEEEauthorblockA{Department of CSE \\
+BUET \\
+Email: your@email.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Wormhole attacks pose a severe threat to Mobile Ad-hoc Networks (MANETs) by creating artificial shortcuts that distort routing decisions. Traditional RTT-based detection methods rely on static thresholds and single-metric analysis, making them ineffective under dynamic network conditions. This paper proposes a five-phase adaptive detection framework integrating multi-metric fusion, statistical learning, probabilistic modeling, deep learning, and distributed consensus. The system evolves from static thresholding to fully adaptive and collaborative detection, significantly improving robustness and accuracy.
+\end{abstract}
+
+\section{Introduction}
+MANETs lack centralized infrastructure, making them vulnerable to routing attacks such as wormholes. In a wormhole attack, malicious nodes create a tunnel to relay packets, misleading routing protocols into selecting suboptimal paths. Existing approaches rely on fixed thresholds and single-metric detection, which fail under dynamic environments.
+
+This work proposes a progressive multi-phase framework that enhances detection capability through adaptive learning and distributed decision-making.
+
+\section{System Overview}
+
+The proposed system consists of five phases:
+
+\begin{enumerate}
+    \item Multi-metric fusion with static threshold
+    \item Adaptive threshold learning
+    \item Probabilistic model-based detection (GMM)
+    \item Deep learning-based classification
+    \item Distributed consensus detection
+\end{enumerate}
+
+\section{Phase 1: Multi-Metric Static Detection}
+
+\subsection{Feature Extraction}
+We extract the following features:
+\begin{itemize}
+    \item Round Trip Time (RTT)
+    \item Hop Count (H)
+    \item Signal Strength Indicator (SSI)
+\end{itemize}
+
+\subsection{Normalized Features}
+\begin{equation}
+\Delta RTT = \frac{RTT_{obs} - RTT_{exp}}{RTT_{exp}}
+\end{equation}
+\begin{equation}
+\Delta H = \frac{H_{obs} - H_{exp}}{H_{exp}}
+\end{equation}
+\begin{equation}
+\Delta SSI = \frac{SSI_{obs} - SSI_{exp}}{SSI_{exp}}
+\end{equation}
+
+\subsection{Fusion Score}
+\begin{equation}
+W = w_1 \Delta RTT + w_2 \Delta H + w_3 \Delta SSI
+\end{equation}
+
+\subsection{Decision Rule}
+\begin{equation}
+\text{If } W > \theta \Rightarrow \text{Wormhole}
+\end{equation}
+
+Threshold $\theta$ is computed as:
+\begin{equation}
+\theta = \mu + k\sigma
+\end{equation}
+
+where $\mu$ and $\sigma$ are derived from normal observations.
+
+\section{Phase 2: Adaptive Threshold Updating}
+
+To adapt to environmental changes, we update threshold dynamically using a Gaussian-based update rule.
+
+\subsection{Update Condition}
+\begin{equation}
+|x - \mu| < \frac{\sigma}{2}
+\end{equation}
+
+\subsection{Mean Update}
+\begin{equation}
+\mu_{new} = (1 - \alpha)\mu + \alpha x
+\end{equation}
+
+\subsection{Variance Update}
+\begin{equation}
+\sigma^2_{new} = (1 - \beta)\sigma^2 + \beta (x - \mu)^2
+\end{equation}
+
+Only stable observations update the model, preventing contamination by attack data.
+
+\section{Phase 3: GMM-Based Probabilistic Detection}
+
+We model the data using a Gaussian Mixture Model (GMM):
+
+\begin{equation}
+p(x) = \sum_{k=1}^{2} \pi_k \mathcal{N}(x | \mu_k, \Sigma_k)
+\end{equation}
+
+where:
+\begin{itemize}
+    \item $C_1$: Normal behavior
+    \item $C_2$: Attack behavior
+\end{itemize}
+
+\subsection{Classification}
+\begin{equation}
+\hat{y} = \arg\max_k P(C_k | x)
+\end{equation}
+
+\subsection{Adaptive Update}
+If:
+\begin{equation}
+|x - \mu_{normal}| < \sigma_{normal}
+\end{equation}
+
+then update GMM parameters.
+
+\section{Phase 4: Deep Learning-Based Detection}
+
+We extend detection using neural networks.
+
+\subsection{Input Features}
+\begin{equation}
+X = [\Delta RTT, \Delta H, \Delta SSI, E, context]
+\end{equation}
+
+\subsection{Model}
+A CNN or fully connected neural network is trained using synthetic NS-3 data.
+
+\subsection{Prediction}
+\begin{equation}
+y = f_{\theta}(X)
+\end{equation}
+
+where $y \in [0,1]$ represents anomaly probability.
+
+\section{Phase 5: Distributed Consensus Detection}
+
+Each node shares suspicion scores.
+
+\subsection{Local Score}
+\begin{equation}
+S_{i \rightarrow j}
+\end{equation}
+
+\subsection{Final Score}
+\begin{equation}
+S_{final}(j) = \text{median}\{S_{i \rightarrow j}\}
+\end{equation}
+
+\subsection{Decision}
+\begin{equation}
+S_{final} > \tau \Rightarrow \text{Confirmed Wormhole}
+\end{equation}
+
+\section{Algorithm}
+
+\begin{algorithm}
+\caption{Adaptive Wormhole Detection}
+\begin{algorithmic}
+\STATE Collect features $X$
+\STATE Compute fusion score $W$
+\IF{$W > \theta$}
+    \STATE Flag suspicious
+\ENDIF
+\STATE Update $\mu, \sigma$ if stable
+\STATE Apply GMM classification
+\STATE Apply Deep Model prediction
+\STATE Broadcast suspicion score
+\STATE Compute consensus
+\IF{consensus exceeded}
+    \STATE Confirm wormhole
+\ENDIF
+\end{algorithmic}
+\end{algorithm}
+
+\section{Conclusion}
+This paper presents a progressive framework transitioning from static detection to adaptive and intelligent wormhole detection. By integrating statistical learning, machine learning, and distributed consensus, the system achieves robust performance in dynamic MANET environments.
+
+\end{document}

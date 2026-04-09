@@ -183,6 +183,60 @@ class RoutingProtocol : public Ipv4RoutingProtocol
     }
 
     /**
+     * Set wormhole attack enable flag
+     * @param f enable wormhole attack flag
+     */
+    void SetEnableWrmAttack(bool f)
+    {
+        m_enableWrmAttack = f;
+    }
+
+    /**
+     * Get wormhole attack enable flag
+     * @returns the wormhole attack enable flag
+     */
+    bool GetEnableWrmAttack() const
+    {
+        return m_enableWrmAttack;
+    }
+
+    /**
+     * Set first end of wormhole tunnel
+     * @param addr IP address of first end
+     */
+    void SetFirstEndWormTunnel(Ipv4Address addr)
+    {
+        m_firstEndWormTunnel = addr;
+    }
+
+    /**
+     * Get first end of wormhole tunnel
+     * @returns IP address of first end
+     */
+    Ipv4Address GetFirstEndWormTunnel() const
+    {
+        return m_firstEndWormTunnel;
+    }
+
+    /**
+     * Set second end of wormhole tunnel
+     * @param addr IP address of second end
+     */
+    void SetSecondEndWormTunnel(Ipv4Address addr)
+    {
+        m_secondEndWormTunnel = addr;
+    }
+
+    /**
+     * Get second end of wormhole tunnel
+     * @returns IP address of second end
+     */
+    Ipv4Address GetSecondEndWormTunnel() const
+    {
+        return m_secondEndWormTunnel;
+    }
+
+    /**
      * Assign a fixed random variable stream number to the random variables
      * used by this model.  Return the number of streams (possibly zero) that
      * have been assigned.
@@ -492,6 +546,11 @@ class RoutingProtocol : public Ipv4RoutingProtocol
     Ptr<UniformRandomVariable> m_uniformRandomVariable;
     /// Keep track of the last bcast time
     Time m_lastBcastTime;
+
+    // Wormhole attack parameters
+    bool m_enableWrmAttack;           ///< Enable wormhole attack
+    Ipv4Address m_firstEndWormTunnel; ///< First end of wormhole tunnel
+    Ipv4Address m_secondEndWormTunnel; ///< Second end of wormhole tunnel
 };
 
 } // namespace aodv

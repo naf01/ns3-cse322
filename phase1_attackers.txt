@@ -1,0 +1,3 @@
+Node	Time	Score	HC	RTT	SSI
+Node 1	15.1005	9.75892	1	2	-61
+Node 2	15.1005	9.61039	1	2	-66

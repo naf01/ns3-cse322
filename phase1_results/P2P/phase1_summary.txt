@@ -1,0 +1,13 @@
+Baseline Statistics (from 1386 samples):
+Mean Score: 0.257143
+Stddev: 0.0343386
+Threshold (μ+3σ): 0.360159
+
+
+Detection Results:
+Total Detection Samples: 10000
+Total Wormhole-Active Samples: 600
+Wormhole Packets Detected: 600
+False Positives: 0
+Detection Rate: 100%
+False Positive Rate: 0%

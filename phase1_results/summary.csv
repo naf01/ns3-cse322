@@ -1,0 +1,6 @@
+Topology,Baseline_Samples,Detection_Samples,Mean_Score,Stddev,Threshold,Total_Packets,Detected,Detection_Rate,FalsePositives,FPRate
+P2P,1387,10001,0.257143,0.0343386,,,600,100%,0,0%
+BUS,1387,10001,0.257143,0.0343386,,,600,100%,0,0%
+MESH,1387,10001,0.257143,0.0343386,,,600,100%,0,0%
+STAR,1387,10001,0.257143,0.0343386,,,600,100%,0,0%
+RING,1387,10001,0.257143,0.0343386,,,600,100%,0,0%

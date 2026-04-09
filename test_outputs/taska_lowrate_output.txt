@@ -1,0 +1,66 @@
+------------------------------------Stats size = 6
+----Flow ID:1
+Sent Packets=1
+Received Packets =0
+Lost Packets =1
+Packet delivery ratio =0%
+Packet loss ratio =100%
+Delay =+0ns
+Jitter =+0ns
+Throughput =-0Kbps
+----Flow ID:2
+Sent Packets=1
+Received Packets =0
+Lost Packets =1
+Packet delivery ratio =0%
+Packet loss ratio =100%
+Delay =+0ns
+Jitter =+0ns
+Throughput =-0Kbps
+----Flow ID:3
+Sent Packets=1
+Received Packets =0
+Lost Packets =1
+Packet delivery ratio =0%
+Packet loss ratio =100%
+Delay =+0ns
+Jitter =+0ns
+Throughput =-0Kbps
+----Flow ID:4
+Sent Packets=1
+Received Packets =1
+Lost Packets =0
+Packet delivery ratio =100%
+Packet loss ratio =0%
+Delay =+1.4616e+08ns
+Jitter =+0ns
+Throughput =4.06233Kbps
+----Flow ID:5
+Sent Packets=1
+Received Packets =0
+Lost Packets =1
+Packet delivery ratio =0%
+Packet loss ratio =100%
+Delay =+0ns
+Jitter =+0ns
+Throughput =-0Kbps
+----Flow ID:6
+Sent Packets=1
+Received Packets =0
+Lost Packets =1
+Packet delivery ratio =0%
+Packet loss ratio =100%
+Delay =+0ns
+Jitter =+0ns
+Throughput =-0Kbps
+--------Total Results of the simulation----------
+
+Total sent packets  =6
+Total Received Packets =1
+Total Lost Packets =5
+Packet Loss ratio =83%
+Packet delivery ratio =16%
+Average Throughput =0.677055Kbps
+End to End Delay =+3.14616e+09ns
+End to End Jitter delay =+0ns
+Total Flod id 6
